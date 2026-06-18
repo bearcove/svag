@@ -1,5 +1,11 @@
 # svag
 
+## Moved to Dodeca
+
+This project has been absorbed into [Dodeca](https://github.com/bearcove/dodeca).
+Future development happens in Dodeca's `libs/svag` tree; this repository is kept
+for history and crate metadata.
+
 [![MIT + Apache 2.0](https://img.shields.io/badge/license-MIT%20%2B%20Apache%202.0-blue)](./LICENSE-MIT)
 [![crates.io](https://img.shields.io/crates/v/svag.svg)](https://crates.io/crates/svag)
 [![docs.rs](https://docs.rs/svag/badge.svg)](https://docs.rs/svag)
